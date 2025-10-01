@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn About Cape Town</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="about">
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="gallery.html">Gallery</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <div class="hero">
+    <img src="images/about.jpg" alt="Cape Town History">
+    <div class="caption">Learn About Cape Town</div>
+  </div>
+
+  <main>
+    <h1>Discover Cape Town</h1>
+
+    <section id="history-section"></section>
+    <section id="attractions-section"></section>
+
+    <button id="toggle-more">Show More Info</button>
+    <div id="extra-info" style="display: none;">
+      <p>Cape Town is home to over 4 million people and is South Africa's legislative capital.</p>
+    </div>
+
+    <section>
+      <button id="new-fun-fact">Fun Fact</button>
+      <p id="fun-fact"></p>
+    </section>
+  </main>
+
+  <!-- Plane -->
+  <img src="images/plane.png" alt="Flying Plane" class="plane">
+
+  <script src="script.js" defer></script>
+</body>
+</html>
